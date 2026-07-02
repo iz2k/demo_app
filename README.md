@@ -9,7 +9,7 @@ Eliges un ejemplo en un combo, ves su **descripción + diagrama**, su **código*
 ## Estructura
 
 ```
-demo_app/   (en Lectures/_resources/)
+demos-concurrencia/   (en Teoria/_resources/)
 ├── app/
 │   ├── main.py        # entrada: GUI, y dispatcher --run-py (para correr Python congelado)
 │   ├── gui.py         # interfaz (CustomTkinter): 3 filas (combo · desc+diagrama · código+salida)
