@@ -1,0 +1,8 @@
+{
+  "id": "02_mutex",
+  "title": "Exclusión mutua (mutex)",
+  "topic": "Tema 10.4 Sincronización",
+  "order": 2,
+  "timeout_s": 20,
+  "expect_hang": false
+}

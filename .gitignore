@@ -1,0 +1,17 @@
+# Ejecutables empaquetados (van como assets de GitHub Releases, no al repo)
+dist/
+
+# Binarios C++ compilados (generados por build/build_examples.py)
+bin/
+
+# Artefactos de PyInstaller (directorios de trabajo)
+build/pyinstaller/
+build/pyinstaller-x86/
+
+# Caches de Python
+**/__pycache__/
+*.py[cod]
+
+# macOS
+.DS_Store
+**/.DS_Store

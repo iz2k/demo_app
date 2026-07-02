@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 420">
+  <text x="350" y="28" text-anchor="middle" font-size="19" font-weight="700" fill="#6B202A">La consola es un recurso compartido: protégela como sección crítica</text>
+
+  <!-- SIN proteger -->
+  <text x="180" y="70" text-anchor="middle" font-size="14" font-weight="700" fill="#c0392b">SIN proteger</text>
+  <rect x="40" y="90" width="120" height="40" rx="8" fill="#d8ece9" stroke="#2A9D8F" stroke-width="2"/>
+  <text x="100" y="115" text-anchor="middle" font-size="12.5" fill="#1d6f64">Hilo A</text>
+  <rect x="200" y="90" width="120" height="40" rx="8" fill="#fbecd2" stroke="#E9A23B" stroke-width="2"/>
+  <text x="260" y="115" text-anchor="middle" font-size="12.5" fill="#9a6a12">Hilo B</text>
+  <line x1="100" y1="130" x2="150" y2="165" stroke="#2A9D8F" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="260" y1="130" x2="210" y2="165" stroke="#E9A23B" stroke-width="2" marker-end="url(#b)"/>
+  <rect x="40" y="170" width="280" height="56" rx="8" fill="#1e2127" stroke="#c0392b" stroke-width="2"/>
+  <text x="180" y="194" text-anchor="middle" font-size="13" font-family="monospace" fill="#e06c75">[hilo [hilo 1A]0]</text>
+  <text x="180" y="214" text-anchor="middle" font-size="11" fill="#e06c75">salida entremezclada</text>
+
+  <!-- CON mutex -->
+  <text x="520" y="70" text-anchor="middle" font-size="14" font-weight="700" fill="#2e8b57">CON mutex</text>
+  <rect x="380" y="90" width="120" height="40" rx="8" fill="#d8ece9" stroke="#2A9D8F" stroke-width="2"/>
+  <text x="440" y="115" text-anchor="middle" font-size="12.5" fill="#1d6f64">Hilo A</text>
+  <rect x="540" y="90" width="120" height="40" rx="8" fill="#fbecd2" stroke="#E9A23B" stroke-width="2"/>
+  <text x="600" y="115" text-anchor="middle" font-size="12.5" fill="#9a6a12">Hilo B (espera)</text>
+  <rect x="468" y="148" width="34" height="26" rx="5" fill="#f3d9dd" stroke="#6B202A" stroke-width="2"/>
+  <text x="485" y="166" text-anchor="middle" font-size="11" font-weight="700" fill="#6B202A">🔒</text>
+  <line x1="440" y1="130" x2="490" y2="165" stroke="#2A9D8F" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="380" y="180" width="280" height="56" rx="8" fill="#1e2127" stroke="#2e8b57" stroke-width="2"/>
+  <text x="520" y="204" text-anchor="middle" font-size="13" font-family="monospace" fill="#98c379">[hilo 0] ...</text>
+  <text x="520" y="222" text-anchor="middle" font-size="13" font-family="monospace" fill="#98c379">[hilo 1] ...</text>
+
+  <rect x="150" y="300" width="400" height="44" rx="9" fill="#eef1f4" stroke="#8a98a6" stroke-width="2"/>
+  <text x="350" y="320" text-anchor="middle" font-size="13" fill="#3a4654">Un hilo escribe la línea ENTERA antes de soltar el cerrojo;</text>
+  <text x="350" y="337" text-anchor="middle" font-size="13" fill="#3a4654">el otro espera su turno.</text>
+
+  <defs>
+    <marker id="a" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#2A9D8F"/></marker>
+    <marker id="b" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#E9A23B"/></marker>
+  </defs>
+</svg>

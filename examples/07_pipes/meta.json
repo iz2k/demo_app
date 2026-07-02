@@ -1,0 +1,8 @@
+{
+  "id": "07_pipes",
+  "title": "Pipes / tuberías (IPC)",
+  "topic": "Tema 10.5 IPC",
+  "order": 7,
+  "timeout_s": 15,
+  "expect_hang": false
+}

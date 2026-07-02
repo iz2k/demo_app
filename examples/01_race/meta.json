@@ -1,0 +1,8 @@
+{
+  "id": "01_race",
+  "title": "Condición de carrera (race condition)",
+  "topic": "Temas 10.2 Procesos · 10.4 Sincronización",
+  "order": 1,
+  "timeout_s": 20,
+  "expect_hang": false
+}

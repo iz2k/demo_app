@@ -1,0 +1,9 @@
+# Runtime (lo que necesita la app):
+customtkinter>=5.2
+pillow
+pygments
+pyinstaller
+
+# Diagramas: se pre-renderizan a PNG con `rsvg-convert` (build/render_diagrams.py),
+# así NO se necesita cairo nativo en runtime ni al empaquetar.
+# rsvg-convert se instala aparte (macOS: `brew install librsvg`).

@@ -1,0 +1,8 @@
+{
+  "id": "06_shared_memory",
+  "title": "Memoria compartida (IPC)",
+  "topic": "Tema 10.5 IPC",
+  "order": 6,
+  "timeout_s": 15,
+  "expect_hang": false
+}

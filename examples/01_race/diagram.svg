@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 420">
+  <text x="350" y="28" text-anchor="middle" font-size="19" font-weight="700" fill="#6B202A">Actualización perdida: ++ no es atómico (leer · sumar · escribir)</text>
+
+  <!-- variable compartida arriba -->
+  <rect x="280" y="48" width="140" height="42" rx="8" fill="#eef1f4" stroke="#8a98a6" stroke-width="2"/>
+  <text x="350" y="68" text-anchor="middle" font-size="13" fill="#3a4654">variable compartida</text>
+  <text x="350" y="84" text-anchor="middle" font-size="14" font-weight="700" fill="#3a4654">contador = 5</text>
+
+  <!-- columnas -->
+  <text x="160" y="120" text-anchor="middle" font-size="15" font-weight="700" fill="#1d6f64">Hilo A  (+1)</text>
+  <text x="540" y="120" text-anchor="middle" font-size="15" font-weight="700" fill="#9a6a12">Hilo B  (+1)</text>
+  <line x1="160" y1="130" x2="160" y2="392" stroke="#2A9D8F" stroke-width="2"/>
+  <line x1="540" y1="130" x2="540" y2="392" stroke="#E9A23B" stroke-width="2"/>
+
+  <!-- pasos A -->
+  <rect x="60" y="150" width="200" height="34" rx="7" fill="#d8ece9" stroke="#2A9D8F" stroke-width="1.6"/>
+  <text x="160" y="172" text-anchor="middle" font-size="12.5" fill="#1d6f64">1) lee contador → 5</text>
+  <rect x="60" y="250" width="200" height="34" rx="7" fill="#d8ece9" stroke="#2A9D8F" stroke-width="1.6"/>
+  <text x="160" y="272" text-anchor="middle" font-size="12.5" fill="#1d6f64">3) escribe 5+1 → 6</text>
+
+  <!-- pasos B (intercalados) -->
+  <rect x="440" y="195" width="200" height="34" rx="7" fill="#fbecd2" stroke="#E9A23B" stroke-width="1.6"/>
+  <text x="540" y="217" text-anchor="middle" font-size="12.5" fill="#9a6a12">2) lee contador → 5</text>
+  <rect x="440" y="300" width="200" height="34" rx="7" fill="#fbecd2" stroke="#E9A23B" stroke-width="1.6"/>
+  <text x="540" y="322" text-anchor="middle" font-size="12.5" fill="#9a6a12">4) escribe 5+1 → 6</text>
+
+  <!-- resultado -->
+  <rect x="210" y="360" width="280" height="46" rx="9" fill="#fdeaea" stroke="#c0392b" stroke-width="2"/>
+  <text x="350" y="380" text-anchor="middle" font-size="13.5" font-weight="700" fill="#9b2620">esperado 7 — real 6</text>
+  <text x="350" y="398" text-anchor="middle" font-size="12.5" fill="#9b2620">¡un incremento se ha perdido!</text>
+</svg>

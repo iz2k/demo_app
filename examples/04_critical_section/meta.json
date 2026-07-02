@@ -1,0 +1,8 @@
+{
+  "id": "04_critical_section",
+  "title": "Sección crítica (consola compartida)",
+  "topic": "Tema 10.4 Sincronización",
+  "order": 4,
+  "timeout_s": 20,
+  "expect_hang": false
+}

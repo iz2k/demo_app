@@ -1,0 +1,8 @@
+{
+  "id": "03_deadlock",
+  "title": "Interbloqueo (deadlock)",
+  "topic": "Tema 10.4 Sincronización",
+  "order": 3,
+  "timeout_s": 6,
+  "expect_hang": true
+}
